@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stone Paper Scissors - Ultimate Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="game-title">
+            ✊ Stone 📄 Paper ✂️ Scissors
+        </h1>
+        
+        <div class="score-board">
+            <div class="score-card">
+                <h3>Player</h3>
+                <div class="score" id="player-score">0</div>
+            </div>
+            <div class="score-card">
+                <h3>Computer</h3>
+                <div class="score" id="computer-score">0</div>
+            </div>
+        </div>
+
+        <div class="game-area">
+            <div class="choice-display">
+                <div class="player-choice">
+                    <h3>Your Choice</h3>
+                    <div class="choice-icon" id="player-choice-icon">❓</div>
+                </div>
+                <div class="vs-text">VS</div>
+                <div class="computer-choice">
+                    <h3>Computer's Choice</h3>
+                    <div class="choice-icon" id="computer-choice-icon">❓</div>
+                </div>
+            </div>
+
+            <div class="result" id="result">
+                Make your move!
+            </div>
+        </div>
+
+        <div class="choices">
+            <button class="choice-btn stone" data-choice="stone">
+                ✊<br>Stone
+            </button>
+            <button class="choice-btn paper" data-choice="paper">
+                📄<br>Paper
+            </button>
+            <button class="choice-btn scissors" data-choice="scissors">
+                ✂️<br>Scissors
+            </button>
+        </div>
+
+        <button class="reset-btn" id="reset-btn">
+            🔄 Reset Game
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
